@@ -1,0 +1,1 @@
+"""MCP server package for the local Blender AI generator."""

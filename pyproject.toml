@@ -1,0 +1,14 @@
+[project]
+name = "3d-model-generator"
+version = "0.1.0"
+description = "Local AI-powered Blender model generator"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "mcp[cli]>=2.3.0",
+    "pydantic>=2.0",
+    "requests>=2.34.2",
+]
+
+[project.scripts]
+modelgen-mcp = "modelgen_mcp.server:main"

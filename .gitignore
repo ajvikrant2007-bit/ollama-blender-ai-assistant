@@ -1,0 +1,52 @@
+# Python-generated files
+__pycache__/
+**/__pycache__/
+*.py[cod]
+build/
+dist/
+wheels/
+*.egg-info/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Machine-specific editor settings
+.vscode/
+
+# Environment files, credentials, and local configuration
+.env
+.env.*
+!.env.example
+*.token
+*.pem
+*.key
+*.p12
+*.pfx
+secrets.*
+credentials.*
+config.local.*
+**/local_config.*
+*.sqlite
+*.sqlite3
+*.db
+
+# Local Blender projects
+*.blend
+*.blend1
+*.blend2
+
+# Caches and temporary files
+.cache/
+**/.cache/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+*.log
+*.tmp
+*.temp
+tmp/
+temp/
